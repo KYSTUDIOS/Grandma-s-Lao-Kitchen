@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grandma's Lao Kitchen</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Grandma's Lao Kitchen home">
+        <img class="brand-logo" src="assets/grandmas-lao-kitchen-logo-transparent.png" alt="Grandma's Lao Kitchen logo" />
+        <span>
+          <strong>Grandma's Lao Kitchen</strong>
+          <small>Homemade Lao & Thai Cuisine</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-menu" class="main-menu" aria-label="Main navigation">
+        <a href="#about">About Us</a>
+        <a href="#food">Our Food</a>
+        <a href="#order">Order</a>
+        <a href="#checkout">Checkout</a>
+        <a href="#assistant">Ask AI</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/khao-niew-ma-muang.png" alt="" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Authentic Lao & Thai flavors</p>
+          <h1>Grandma's Lao Kitchen</h1>
+          <p class="hero-copy">Handmade comfort dishes, fragrant coconut desserts, and family recipes prepared with warmth, balance, and tradition.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#food">View Our Food</a>
+            <a class="button secondary" href="#order">Start an Order</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section intro-section">
+        <div class="section-label">About Us</div>
+        <div class="intro-grid">
+          <h2>Food rooted in family, celebration, and Southeast Asian tradition.</h2>
+          <p>We share authentic Lao and Thai cuisine made for gatherings, special occasions, weekly cravings, and anyone who misses the taste of home. Every dish highlights the balance these cuisines are loved for: sweet, salty, creamy, fragrant, and bright.</p>
+        </div>
+      </section>
+
+      <section id="food" class="section food-section">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">Our Food</div>
+            <h2>Featured dishes</h2>
+          </div>
+          <p>Explore a small preview of what is available. Reach out for current availability, party trays, and custom orders.</p>
+        </div>
+
+        <div class="food-grid">
+          <article class="food-card" data-item="Khao Niew Ma Muang">
+            <img src="assets/khao-niew-ma-muang.png" alt="Khao Niew Ma Muang, mango sticky rice with coconut sauce" />
+            <div class="food-card-order" aria-label="Select quantity for Khao Niew Ma Muang">
+              <span>How many?</span>
+              <div class="quantity-control">
+                <button type="button" class="qty-btn" data-action="decrease" aria-label="Decrease Khao Niew Ma Muang quantity">-</button>
+                <output class="qty-value">0</output>
+                <button type="button" class="qty-btn" data-action="increase" aria-label="Increase Khao Niew Ma Muang quantity">+</button>
+              </div>
+              <button type="button" class="add-to-cart">Add to checkout</button>
+            </div>
+            <div class="food-card-body">
+              <p class="food-tag">Dessert</p>
+              <h3>Khao Niew Ma Muang</h3>
+              <p>The famous Thai and Lao dessert of sweet, coconut-infused sticky rice served with fresh, ripe mango.</p>
+            </div>
+          </article>
+
+          <article class="food-card" data-item="Khao Nom Sun">
+            <img src="assets/khao-nom-sun.png" alt="Khao Nom Sun, colorful Lao steamed layer cakes shaped like flowers" />
+            <div class="food-card-order" aria-label="Select quantity for Khao Nom Sun">
+              <span>How many?</span>
+              <div class="quantity-control">
+                <button type="button" class="qty-btn" data-action="decrease" aria-label="Decrease Khao Nom Sun quantity">-</button>
+                <output class="qty-value">0</output>
+                <button type="button" class="qty-btn" data-action="increase" aria-label="Increase Khao Nom Sun quantity">+</button>
+              </div>
+              <button type="button" class="add-to-cart">Add to checkout</button>
+            </div>
+            <div class="food-card-body">
+              <p class="food-tag">Traditional Lao Sweet</p>
+              <h3>Khao Nom Sun</h3>
+              <p>A traditional Lao steamed layer cake made from tapioca flour, rice flour, and rich coconut milk. Naturally sweet, chewy, and slightly fragrant.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="order" class="order-section">
+        <div>
+          <div class="section-label">Order</div>
+          <h2>Ready to order or ask what is available?</h2>
+          <p>Pickup, party trays, and custom orders are available by request. Send the dish name, quantity, pickup date, and any allergy notes. We will confirm availability and timing.</p>
+        </div>
+        <a class="button primary" href="mailto:kyrons2006@gmail.com?subject=Food%20Order%20Request">Request an Order</a>
+      </section>
+
+      <section id="checkout" class="section checkout-section">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">Checkout</div>
+            <h2>Your order list</h2>
+          </div>
+          <p>Select quantities from the food cards, then email or call to confirm your order.</p>
+        </div>
+
+        <div class="checkout-panel">
+          <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Hover over a dish and add a quantity to start your order list.</p>
+          </div>
+          <div class="checkout-actions">
+            <a id="checkout-email" class="button primary" href="mailto:kyrons2006@gmail.com?subject=Food%20Order%20Request">Email Order</a>
+            <a class="button secondary dark" href="tel:+12019375710">Call or Text (201) 937-5710</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="assistant" class="section assistant-section">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">AI Helper</div>
+            <h2>Ask about the food</h2>
+          </div>
+          <p>Type a question about dishes, ingredients, ordering, pickup, or desserts.</p>
+        </div>
+
+        <div class="assistant-shell">
+          <div id="chat-log" class="chat-log" aria-live="polite">
+            <div class="chat-message bot">Hi, I can answer quick questions about our Lao and Thai dishes, ingredients, and ordering.</div>
+          </div>
+          <form id="chat-form" class="chat-form">
+            <label class="sr-only" for="chat-input">Ask a question</label>
+            <input id="chat-input" type="text" placeholder="Ask about mango sticky rice, pickup, allergies..." autocomplete="off" />
+            <button class="button primary" type="submit">Ask</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div>
+          <div class="section-label">Contact Us</div>
+          <h2>Bring Lao and Thai flavor to your next table.</h2>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:kyrons2006@gmail.com">kyrons2006@gmail.com</a>
+          <a href="tel:+12019375710">(201) 937-5710</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Grandma's Lao Kitchen</p>
+      <p>Authentic family recipes, made with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
